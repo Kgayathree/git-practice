@@ -1,0 +1,4 @@
+Account Name: ABC Technologies
+Account Type: Customer
+Industry: IT
+Status: Active
